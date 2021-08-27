@@ -9,8 +9,7 @@
 * 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
 * Learn about Props in vs Props out
 
-**FIRST FLIGHT CHECKLIST**
-(Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
+**FIRST FLIGHT CHECKLIST** - (Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
 
 * Calibrate, subtrim and center your sticks. Set your endpoints.
 * Test failsafe.
