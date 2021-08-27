@@ -7,7 +7,7 @@
 * Setup LQ/RSSI in your OSD and learn what it means.
 * [Take the time to learn to solder](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Soldering), it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
 * 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
-* Learn about Props in vs Props out
+* [Learn about Props in vs Props out](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Props-In-vs-Props-Out)
 * [Learn about proper battery storage, charging and charge rates, when to land, etc](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Batteries)
 
 <h3><ins>First Flight Checklist</ins></h3> 
