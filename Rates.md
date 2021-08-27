@@ -1,4 +1,4 @@
-## Resources for Info about Rates
+## Info about Rates
 
 Betaflight Rates tuning. How to make your quad feel right for the way you like to fly.
 
