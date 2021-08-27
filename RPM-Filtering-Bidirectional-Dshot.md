@@ -1,4 +1,4 @@
-**Resources for information about setting up and configuring RPM Filtering/Bidirectional Dshot**
+## Resources for information about setting up and configuring RPM Filtering/Bidirectional Dshot
 
 Betaflight 4.1 RPM Filter Setup | THE BEST BETAFLIGHT HAS EVER FLOWN
 
