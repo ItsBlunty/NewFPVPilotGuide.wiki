@@ -26,7 +26,7 @@
 * Tighten all screws and nuts.
 * Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
 
-**END OF FIRST FLIGHT CHECKLIST**
+<h3><ins>END OF FIRST FLIGHT CHECKLIST</ins></h3>
 
 * Hit stop on your goggle DVR if needed.
 * Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
@@ -34,7 +34,8 @@
 * Get your battery to storage charge if you flew it down pretty low.
 
 
-**MAYBE WAIT ON THESE**
+
+<h3><ins>MAYBE WAIT ON THESE</ins></h3>
 
 * TBS WIFI Setup
 * Try a bunch of props, once comfortable and ready to feel the difference
