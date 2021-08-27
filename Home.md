@@ -14,7 +14,7 @@
 
 **Note: Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.**
 
-* Calibrate, subtrim and center your sticks. Set your endpoints.
+* [Calibrate, subtrim and center your sticks. Set your endpoints.](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/OpenTX-Calibration,-Center-Point,-and-Endpoints)
 * Test failsafe.
 * Test your buzzer and DVR for quad retrieval. Consider a battery backed buzzer
 * Confirm on the setup tab that the quad is moving correctly relative to the green arrow (the front of the quad) in each direction of rotation: Pitch, Roll, and Yaw.
