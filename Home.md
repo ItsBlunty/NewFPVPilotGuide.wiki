@@ -1,4 +1,4 @@
-<h3><ins>TAKE THE TIME TO DO THESE</ins></h3>
+<h3><ins>Take The Time to Do These Things</ins></h3>
 
 * Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
 * Turn on RPM Filtering and Flash to the firmware for it
@@ -10,7 +10,7 @@
 * Learn about Props in vs Props out
 * Learn about proper battery storage, charging and charge rates, when to land, etc
 
-<h3><ins>FIRST FLIGHT CHECKLIST</ins></h3> 
+<h3><ins>First Flight Checklist</ins></h3> 
 
 **Note: Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.**
 
@@ -26,7 +26,7 @@
 * Tighten all screws and nuts.
 * Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
 
-<h3><ins>END OF FIRST FLIGHT CHECKLIST</ins></h3>
+<h3><ins>End of First Flight Checklist</ins></h3>
 
 * Hit stop on your goggle DVR if needed.
 * Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
@@ -35,7 +35,7 @@
 
 
 
-<h3><ins>MAYBE WAIT ON THESE</ins></h3>
+<h3><ins>Things to Consider Waiting On Until You Have More Experience</ins></h3>
 
 * TBS WIFI Setup
 * Try a bunch of props, once comfortable and ready to feel the difference
