@@ -39,5 +39,5 @@
 
 * TBS WIFI Setup
 * Try a bunch of props, once comfortable and ready to feel the difference
-* Tuning PIDs, just run defaults or presets until you know what you are looking for and are ready to dive in
+* [Tuning PIDs and Filters](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Tuning-PIDs-and-Filters), just run defaults or presets until you know what you are looking for and are ready to dive in
 * Flying with an action cam. This adds to the risk/cost of crashing your drone. Wait until you are more practiced and you feel you are ready for this.
