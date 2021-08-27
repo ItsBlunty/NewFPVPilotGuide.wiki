@@ -1,4 +1,4 @@
-**## TAKE THE TIME TO DO THESE**
+**TAKE THE TIME TO DO THESE**
 
 Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
 Turn on RPM Filtering and Flash to the firmware for it
@@ -9,7 +9,7 @@ Take the time to learn to solder, it’s an extremely valuable skill and is quit
 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
 Learn about Props in vs Props out
 
-**## FIRST FLIGHT CHECKLIST**
+**FIRST FLIGHT CHECKLIST**
 
 (Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
 Calibrate, subtrim and center your sticks. Set your endpoints.
