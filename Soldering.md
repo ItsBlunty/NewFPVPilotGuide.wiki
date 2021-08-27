@@ -1,4 +1,4 @@
-## Resources for Learning and Improving at Soldering
+## Information for Learning and Improving at Soldering
 
 How To Perfect Solder Joint 🤫 | FPV Drone | Pro Soldering Tips & Tricks
 
