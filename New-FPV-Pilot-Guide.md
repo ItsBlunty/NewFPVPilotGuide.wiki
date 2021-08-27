@@ -24,7 +24,7 @@ Set a low to medium camera angle to start, and work up as you learn.
 Tighten all screws and nuts.
 Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
 
-**## END OF FIRST FLIGHT CHECKLIST**
+**END OF FIRST FLIGHT CHECKLIST**
 
 Hit stop on your goggle DVR if needed.
 Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
@@ -32,7 +32,7 @@ Check your quad once over for any damage. Even if you didn’t land hard or cras
 Get your battery to storage charge if you flew it down pretty low.
 
 
-**## MAYBE WAIT ON THESE**
+**MAYBE WAIT ON THESE**
 
 TBS WIFI Setup
 Try a bunch of props, once comfortable and ready to feel the difference
