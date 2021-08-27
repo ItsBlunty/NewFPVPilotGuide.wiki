@@ -1,40 +1,40 @@
 **TAKE THE TIME TO DO THESE**
 
-Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
-Turn on RPM Filtering and Flash to the firmware for it
-Take the time to setup Smartaudio and learn about VTX channels and powers
-Learn about and setup your rates for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
-Setup LQ/RSSI in your OSD and learn what it means.
-Take the time to learn to solder, it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
-3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
-Learn about Props in vs Props out
+* Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
+* Turn on RPM Filtering and Flash to the firmware for it
+* Take the time to setup Smartaudio and learn about VTX channels and powers
+* Learn about and setup your rates for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
+* Setup LQ/RSSI in your OSD and learn what it means.
+* Take the time to learn to solder, it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
+* 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
+* Learn about Props in vs Props out
 
 **FIRST FLIGHT CHECKLIST**
-
 (Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
-Calibrate, subtrim and center your sticks. Set your endpoints.
-Test failsafe.
-Test your buzzer and DVR for quad retrieval. Consider a battery backed buzzer
-Confirm on the setup tab that the quad is moving correctly relative to the green arrow (the front of the quad) in each direction of rotation: Pitch, Roll, and Yaw.
-Confirm motor direction vs the quad image in betaflight with the motors tab
-Also Confirm motor location by testing with the motors tab.
-Confirm that when you place your props on the motors, you match the rotations. So counterclockwise props go on counterclockwise motors and vice-versa.
-Make sure your props are right side up! There is a wrong way to mount them, typically the text on the prop goes up
-Set a low to medium camera angle to start, and work up as you learn.
-Tighten all screws and nuts.
-Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
+
+* Calibrate, subtrim and center your sticks. Set your endpoints.
+* Test failsafe.
+* Test your buzzer and DVR for quad retrieval. Consider a battery backed buzzer
+* Confirm on the setup tab that the quad is moving correctly relative to the green arrow (the front of the quad) in each direction of rotation: Pitch, Roll, and Yaw.
+* Confirm motor direction vs the quad image in betaflight with the motors tab
+* Also Confirm motor location by testing with the motors tab.
+* Confirm that when you place your props on the motors, you match the rotations. So counterclockwise props go on counterclockwise motors and vice-versa.
+* Make sure your props are right side up! There is a wrong way to mount them, typically the text on the prop goes up
+* Set a low to medium camera angle to start, and work up as you learn.
+* Tighten all screws and nuts.
+* Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
 
 **END OF FIRST FLIGHT CHECKLIST**
 
-Hit stop on your goggle DVR if needed.
-Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
-Check your quad once over for any damage. Even if you didn’t land hard or crash, you want to make sure the build held up. Inspect for nicked wires, loose screws, missing components, etc.
-Get your battery to storage charge if you flew it down pretty low.
+* Hit stop on your goggle DVR if needed.
+* Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
+* Check your quad once over for any damage. Even if you didn’t land hard or crash, you want to make sure the build held up. Inspect for nicked wires, loose screws, missing components, etc.
+* Get your battery to storage charge if you flew it down pretty low.
 
 
 **MAYBE WAIT ON THESE**
 
-TBS WIFI Setup
-Try a bunch of props, once comfortable and ready to feel the difference
-Tuning PIDs, just run defaults or presets until you know what you are looking for and are ready to dive in
-Flying with an action cam. This adds to the risk/cost of crashing your drone. Wait until you are more practiced and you feel you are ready for this.
+* TBS WIFI Setup
+* Try a bunch of props, once comfortable and ready to feel the difference
+* Tuning PIDs, just run defaults or presets until you know what you are looking for and are ready to dive in
+* Flying with an action cam. This adds to the risk/cost of crashing your drone. Wait until you are more practiced and you feel you are ready for this.
