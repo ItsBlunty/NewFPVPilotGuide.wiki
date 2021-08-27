@@ -1,4 +1,4 @@
-## Laws for Recreational Pilots
+## Laws for Recreational Pilots in the United States
 
 What are the rules to fly your drone in 2021?
 
