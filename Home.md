@@ -8,6 +8,7 @@
 * Take the time to learn to solder, it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
 * 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
 * Learn about Props in vs Props out
+* Learn about proper battery storage, charging and charge rates, when to land, etc
 
 **FIRST FLIGHT CHECKLIST** - (Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
 
