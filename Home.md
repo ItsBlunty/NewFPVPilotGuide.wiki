@@ -3,7 +3,7 @@
 * Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
 * Turn on RPM Filtering and Flash to the firmware for it
 * Take the time to setup Smartaudio and learn about VTX channels and powers
-* Learn about and setup your rates for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
+* [https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Rates](Learn about and setup your rates) for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
 * Setup LQ/RSSI in your OSD and learn what it means.
 * Take the time to learn to solder, it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
 * 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
