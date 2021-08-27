@@ -24,7 +24,7 @@
 * Make sure your props are right side up! There is a wrong way to mount them, typically the text on the prop goes up
 * Set a low to medium camera angle to start, and work up as you learn.
 * Tighten all screws and nuts.
-* Understand your laws and restrictions for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
+* [Understand your laws and restrictions](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Laws-and-Restrictions) for flight before you takeoff for the first time, including LAANC, FAA Recreational Laws, TRUST test, etc.
 
 <h3><ins>End of First Flight Checklist</ins></h3>
 
