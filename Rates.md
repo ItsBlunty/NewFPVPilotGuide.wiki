@@ -1,4 +1,6 @@
-**Resources for Info about Rates**
+## Resources for Info about Rates
+
+
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=RneayCxDN4A
 " target="_blank"><img src="https://img.youtube.com/vi/RneayCxDN4A/0.jpg" 
