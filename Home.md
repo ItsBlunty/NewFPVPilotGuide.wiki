@@ -1,4 +1,4 @@
-**TAKE THE TIME TO DO THESE**
+<h3><ins>TAKE THE TIME TO DO THESE</ins></h3>
 
 * Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
 * Turn on RPM Filtering and Flash to the firmware for it
@@ -10,7 +10,9 @@
 * Learn about Props in vs Props out
 * Learn about proper battery storage, charging and charge rates, when to land, etc
 
-**FIRST FLIGHT CHECKLIST** - (Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.)
+<h3><ins>FIRST FLIGHT CHECKLIST</ins></h3> 
+
+**Note: Always perform these tests with your props off to avoid hurting yourself or damaging property. You might think you will be careful or safe, but this is a bad idea, please remove props before testing things inside or on betaflight.**
 
 * Calibrate, subtrim and center your sticks. Set your endpoints.
 * Test failsafe.
