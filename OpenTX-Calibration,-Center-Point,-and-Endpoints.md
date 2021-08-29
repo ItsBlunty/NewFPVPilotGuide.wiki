@@ -1,6 +1,6 @@
 ## Information about OpenTX Stick Setup
 
-Calibrate Channel Endpoints (SUPER SIMPLE!)
+<u><b><h3>Calibrate Channel Endpoints (SUPER SIMPLE!)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=07rizhsoZT8
 " target="_blank"><img src="https://img.youtube.com/vi/07rizhsoZT8/0.jpg" 
