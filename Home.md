@@ -1,6 +1,6 @@
 <h3><ins>Take The Time to Do These Things</ins></h3>
 
-* Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc, just not Frsky, you will end up replacing receivers just buy the good stuff
+* [Get off of Frsky early. Crossfire, ELRS, Ghost, Tracer, etc](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/RC-Links), just not Frsky, you will end up replacing receivers just buy the good stuff
 * [Turn on RPM Filtering/Bidirectional Dshot and Flash to compatible firmware for it](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/RPM-Filtering-Bidirectional-Dshot)
 * Take the time to setup Smartaudio and learn about VTX channels and powers
 * [Learn about and setup your rates](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Rates) for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
