@@ -1,5 +1,18 @@
 ## Information about Batteries for FPV
 
+Oscar Liang's Text Guide to Everything about Lipo Batteries
+
+<a href="https://oscarliang.com/lipo-battery-guide/" target="_blank"><img src="https://oscarliang.com/ctt/uploads/2017/02/lipo-battery-guide-fpv-racing-drone-mini-quad-quadcopter-rc.jpg" 
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+
+***
+
+Common Beginners RC Questions - LIPO Basics and Charging Tips
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=XuTHapf8cpM
+" target="_blank"><img src="https://img.youtube.com/vi/XuTHapf8cpM/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+
 How to FPV (Part 6) LiPo Battery Management | Make your LiPos last longer!
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=OU7AdyFMJQE
