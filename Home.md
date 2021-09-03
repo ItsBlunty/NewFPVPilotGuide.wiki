@@ -28,8 +28,8 @@
 
 <h3><ins>End of First Flight Checklist</ins></h3>
 
-* Hit stop on your goggle DVR if needed.
-* Immediately unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
+* Hit stop on your goggle DVR if needed before unplugging, some DVRs record in formats that need to close the file, else it will be partially or fully corrupted.
+* Immediately after, unplug your battery and feel your motors for heat. This is an indication of how hard they are working and can be an early sign of hardware or software issues. You should really only be concerned if they are too hot to hold your finger on.
 * Check your quad once over for any damage. Even if you didn’t land hard or crash, you want to make sure the build held up. Inspect for nicked wires, loose screws, missing components, etc.
 * Get your battery to storage charge if you flew it down pretty low.
 
