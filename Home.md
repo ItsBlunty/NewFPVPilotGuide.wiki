@@ -4,7 +4,7 @@
 * [Turn on RPM Filtering/Bidirectional Dshot and Flash to compatible firmware for it](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/RPM-Filtering-Bidirectional-Dshot)
 * Take the time to setup Smartaudio and learn about VTX channels and powers
 * [Learn about and setup your rates](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Rates) for your style and skillset. Higher rates take more precision to control and may be worse for beginners.
-* Setup LQ/RSSI in your OSD and learn what it means.
+* [Setup LQ/RSSI in your OSD and learn what they and other RC link stats mean.](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/RC-Link-Statistics)
 * [Take the time to learn to solder](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Soldering), it’s an extremely valuable skill and is quite necessary as you move forward in the hobby.
 * 3 stage arming (or at least be aware of the throttle stage if you refuse to set a prearm)
 * [Learn about Props in vs Props out](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Props-In-vs-Props-Out)
