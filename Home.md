@@ -37,7 +37,7 @@
 
 <h3><ins>Things to Consider Waiting On Until You Have More Experience</ins></h3>
 
-* TBS WIFI Setup
+* [Setup TBS Cloud if you're using Crossfire or Tracer to get extra features, including multibind and TBS Fusion VTX Control and Dynamic Power.](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/TBS-Cloud-Setup-and-Features)
 * Try a bunch of props, once comfortable and ready to feel the difference
 * [Tuning PIDs and Filters](https://github.com/ItsBlunty/NewFPVPilotGuide/wiki/Tuning-PIDs-and-Filters), just run defaults or presets until you know what you are looking for and are ready to dive in
 * Flying with an action cam. This adds to the risk/cost of crashing your drone. Wait until you are more practiced and you feel you are ready for this.
