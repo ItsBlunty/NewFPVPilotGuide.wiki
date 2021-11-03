@@ -7,7 +7,7 @@ Level 2 - https://twitter.com/i/broadcasts/1dRKZlzzbMbJB
 Level 3 - https://twitter.com/i/broadcasts/1BdGYwlBprLxX  
 Level 4 - https://twitter.com/i/broadcasts/1OwxWzljPznJQ  
 Level 5 - https://twitter.com/i/broadcasts/1MYxNnbVeNPxw  
-Level 6 - Airs 11/3  
+Level 6 - (11/3/21) - https://twitter.com/i/broadcasts/1zqJVBwROOwJB 
 
 ------------------------------------------------------------
 
