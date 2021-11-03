@@ -1,0 +1,46 @@
+# List of the DRL Vods
+
+## Current Season - 2021 World Championship Season
+
+Level 1 - https://twitter.com/i/broadcasts/1ynJOZEzXoWGR
+Level 2 - https://twitter.com/i/broadcasts/1dRKZlzzbMbJB
+Level 3 - https://twitter.com/i/broadcasts/1BdGYwlBprLxX
+Level 4 - https://twitter.com/i/broadcasts/1OwxWzljPznJQ
+Level 5 - https://twitter.com/i/broadcasts/1MYxNnbVeNPxw
+Level 6 - Airs 11/3
+
+------------------------------------------------------------
+
+# Past Seasons
+
+## 2019 Season
+
+Level 1 - https://twitter.com/i/broadcasts/1YqKDBgoqWVJV
+Level 3 - https://twitter.com/i/broadcasts/1rmxPXnnoNXxN
+Level 4 - https://twitter.com/i/broadcasts/1vOxwoNRRBNxB
+Level 5 - https://twitter.com/i/broadcasts/1yNGaQXqBpVGj
+Level 6 - https://twitter.com/i/broadcasts/1YpJkQvnXqBKj
+Level 7 - https://twitter.com/i/broadcasts/1MYGNkkRvMwJw
+
+## 2020 Allianz World Championship Season
+
+Level 1 & 2 - https://twitter.com/i/broadcasts/1OwGWLYmZdAJQ
+Level 3 & 4 - https://twitter.com/i/broadcasts/1lPKqLOeaNbxb
+Level 5 & 6 - https://twitter.com/i/broadcasts/1djGXoWzQZOKZ
+Level 7 & 8 - https://twitter.com/i/broadcasts/1vOxwEnPenWGB
+Level 9 - https://twitter.com/i/broadcasts/1YqJDeWZLekxV
+Level 10 & 11 - https://twitter.com/i/broadcasts/1MnxnlorVqMGO
+Level 12 & 13 - https://twitter.com/i/broadcasts/1dRKZNvEWzwKB
+Level 14 & Singapore Champions - https://twitter.com/i/broadcasts/1dRKZNVybyzKB
+Level 15 - https://twitter.com/i/broadcasts/1mnxeaYmMnqxX
+Level 15 & 16 - https://twitter.com/i/broadcasts/1rmGPzRyaoZxN
+
+## 2020 Fanduel Sim Racing Cup Season
+
+Level 1 - https://twitter.com/i/broadcasts/1mrGmQkVpYVGy
+Level 2 - https://twitter.com/i/broadcasts/1BdGYQrqPzyGX
+Level 3 - https://twitter.com/i/broadcasts/1MYxNkwdYwZKw
+Level 4 - https://twitter.com/i/broadcasts/1MYxNVZNYMOxw
+Level 5 - https://twitter.com/i/broadcasts/1mrGmEqMRgdGy
+Level 7 - https://twitter.com/i/broadcasts/1MYxNVaZrPnxw
+Level 8 - https://twitter.com/i/broadcasts/1yoKMXnAoknxQ 
