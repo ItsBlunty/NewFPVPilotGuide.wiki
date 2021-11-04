@@ -8,6 +8,8 @@ Level 3 - https://twitter.com/i/broadcasts/1BdGYwlBprLxX
 Level 4 - https://twitter.com/i/broadcasts/1OwxWzljPznJQ  
 Level 5 - https://twitter.com/i/broadcasts/1MYxNnbVeNPxw  
 Level 6 - (11/3/21) - https://twitter.com/i/broadcasts/1zqJVBwROOwJB 
+Level 7 - Airs 11/10/21
+Level 8 - Airs 11/17/21
 
 ------------------------------------------------------------
 
