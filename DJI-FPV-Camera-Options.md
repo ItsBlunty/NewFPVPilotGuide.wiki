@@ -1,16 +1,16 @@
 ## Current Standings
 | Camera Name | Manufacturer | Form Factor | Max Framerate | DJI Adjustable Features (4:3, Low Latency, Image Adjustment) | Low Light Performance | Image Quality |
 | ---- | -------- | -------- | --------- | ---------------------- | ------------ | ---------- |
-| DJI Air Unit Cam (Original Cam) | DJI/Caddx | 20.5mmx20.5mm | 120fps | All Features | Very Poor/Grainy | Excellent - 10/10 |
-| Caddx Air Unit Cam | Caddx | 19mmx19mm | 120fps | All Features | Very Poor/Grainy |
-| Nebula Pro | Caddx | 19mmx19mm | 120fps | All Features | Very Poor/Grainy |
-| Nebula Pro Nano | Caddx | 14mm(wide)x16mm(tall) | 120fps | All Features | Slightly lower quality than the Caddx Air Unit Cam and Nebula Pro, but uses 1080p sensors and provides full features in a Nano form factor. |
-| Falcon Nano | Runcam | 14mm(wide)x16mm(tall) | 120fps | All Features | Waiting on Video Reviews (12/1/21). Uses 1080p sensors and provide full features in a Nano form factor. |
-| Polar Micro | Caddx | 19mmx19mm | 60fps | No Features (Brightness/Saturation - manual adjustment) | Night Focused Cam with good quality but fluxuating white balance  issues, allows adjustment of Brightness and Saturation through analog wires. |
-| Polar Nano | Caddx | 14mmx14mm | 60fps | No Features | Night Focused Cam with good quality but fluxuating white balance  issues. Nano seems to perform close to but not as good as the Polar Micro |
-| Phoenix HD | Runcam | 19mmx19mm | 60fps | No Features | Day/Night Cam that seems a bit worse than Caddx Polar image, but a bit better brightness at night. Has more noise at low light than polar. |
-| Runcam MIPI | Runcam | 19mmx19mm | 60fps | No Features | Day/Night Cam that seems similar to Caddx Polar without white balance issues but a bit worse night performance |
-| Nebula Micro | Caddx | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | Performs better in Low Light than the DJI Air Unit/Caddx Air Unit/Nebula Pro Cams, but not as good as the Polar or MIPI.  |
-| Eachine Micro | Eachine | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | Performs better in Low Light than the DJI Air Unit/Caddx Air Unit/Nebula Pro Cams, but not as good as the Polar or MIPI. |
-| Racer 4 | Runcam | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | Performs better in Low Light than the DJI Air Unit/Caddx Air Unit/Nebula Pro Cams, but not as good as the Polar or MIPI. |
-| Nebula Nano | Caddx | 14mmx14mm | 60fps | No Features | Performs better in Low Light than the DJI Air Unit/Caddx Air Unit/Nebula Pro Cams, but not as good as the Polar or MIPI. |
+| DJI Air Unit Cam (Original Cam) | DJI/Caddx | 20.5mmx20.5mm | 120fps | All Features | 2/10 | 10/10 |
+| Caddx Air Unit Cam | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
+| Nebula Pro | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
+| Nebula Pro Nano | Caddx | 14mm(wide)x16mm(tall) | 120fps | All Features | ?/10 | 8/10 |
+| Falcon Nano | Runcam | 14mm(wide)x16mm(tall) | 120fps | All Features | ?/10 | ?/10 |
+| Polar Micro | Caddx | 19mmx19mm | 60fps | No Features (Brightness/Saturation - manual adjustment) | 10/10 | 8/10 |
+| Polar Nano | Caddx | 14mmx14mm | 60fps | No Features | 9/10 | 7.5/10 |
+| Phoenix HD | Runcam | 19mmx19mm | 60fps | No Features | 8/10 | 7/10 |
+| Runcam MIPI | Runcam | 19mmx19mm | 60fps | No Features | 8/10 | 7/10 |
+| Nebula Micro | Caddx | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | 6/10 | 3.5/10 |
+| Eachine Micro | Eachine | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | 6/10 | 3.5/10 | 
+| Racer 4 | Runcam | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | 6/10 | 3.5/10 |
+| Nebula Nano | Caddx | 14mmx14mm | 60fps | No Features | 5/10 | 3.5/10 |
