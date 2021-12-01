@@ -1,6 +1,6 @@
 ## DJI Camera Options
 | Camera Name | Manufacturer | Form Factor | Max Framerate | DJI Adjustable Features (4:3, Low Latency, Image Adjustment) | Low Light Performance | Image Quality |
-| ---- | -------- | -------- | --------- | ---------------------- | ------------ | ---------- |
+| --------- | -------- | -------- | --------- | ---------------------- | ------------ | ---------- |
 | DJI Air Unit Cam (Original Cam) | DJI/Caddx | 20.5mmx20.5mm | 120fps | All Features | 2/10 | 10/10 |
 | Caddx Air Unit Cam | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
 | Nebula Pro | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
