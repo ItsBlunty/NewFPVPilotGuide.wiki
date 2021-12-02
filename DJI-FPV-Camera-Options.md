@@ -4,8 +4,8 @@
 | DJI Air Unit Cam (Original Cam) | DJI/Caddx | 20.5mmx20.5mm | 120fps | All Features | 2/10 | 10/10 |
 | Caddx Air Unit Cam | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
 | Nebula Pro | Caddx | 19mmx19mm | 120fps | All Features | 2/10 | 9/10 |
-| Nebula Pro Nano | Caddx | 14mm(wide)x16mm(tall) | 120fps | All Features | ?/10 | 8/10 |
-| Falcon Nano | Runcam | 14mm(wide)x16mm(tall) | 120fps | All Features | ?/10 | ?/10 |
+| Nebula Pro Nano | Caddx | 14mmx16mm | 120fps | All Features | ?/10 | 8/10 |
+| Falcon Nano | Runcam | 14mmx16mm | 120fps | All Features | ?/10 | ?/10 |
 | Polar Micro | Caddx | 19mmx19mm | 60fps | No Features (Brightness/Saturation - manual adjustment) | 10/10 | 8/10 |
 | Polar Nano | Caddx | 14mmx14mm | 60fps | No Features | 9/10 | 7.5/10 |
 | Phoenix HD | Runcam | 19mmx19mm | 60fps | No Features | 8/10 | 7/10 |
