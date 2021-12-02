@@ -11,7 +11,7 @@ Level 6 - Beale Street - IRL - https://twitter.com/i/broadcasts/1zqJVBwROOwJB
 Level 7 - Memphis - IRL - https://twitter.com/i/broadcasts/1ynKOZvmvPkxR  
 Level 8 - Tennessee - IRL - Will broadcast later in the season  
 Level 9 - Campground - Sim - https://twitter.com/i/broadcasts/1djGXPjRlQEGZ  
-Level 10 - Kingdom - Sim - (11/24/21) - https://twitter.com/i/broadcasts/1YqxopzayPjKv
+Level 10 - Kingdom - Sim - https://twitter.com/i/broadcasts/1YqxopzayPjKv  
 Level 11 - Biosphere - Sim - (12/1/21) - https://twitter.com/i/broadcasts/1nAKEYlDeOAKL
 
 ------------------------------------------------------------
