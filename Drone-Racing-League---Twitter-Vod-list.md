@@ -13,6 +13,7 @@ Level 8 - Tennessee - IRL - Will broadcast later in the season
 Level 9 - Campground - Sim - https://twitter.com/i/broadcasts/1djGXPjRlQEGZ  
 Level 10 - Kingdom - Sim - https://twitter.com/i/broadcasts/1YqxopzayPjKv  
 Level 11 - Biosphere - Sim - (12/1/21) - https://twitter.com/i/broadcasts/1nAKEYlDeOAKL
+Level 12 - Boneyard - Sim - (12/8/21) - https://twitter.com/i/broadcasts/1gqxvlzyZmRGB
 
 ------------------------------------------------------------
 
