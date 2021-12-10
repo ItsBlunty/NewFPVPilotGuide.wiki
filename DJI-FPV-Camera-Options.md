@@ -9,6 +9,7 @@
 | Polar Micro | Caddx | 19mmx19mm | 60fps | No Features (Brightness/Saturation - manual adjustment) | 10/10 | 8/10 |
 | Polar Nano | Caddx | 14mmx14mm | 60fps | No Features | 9/10 | 7.5/10 |
 | Phoenix HD | Runcam | 19mmx19mm | 60fps | No Features | 8/10 | 7/10 |
+| Phoenix HD Nano | Runcam | 14mmx16mm | 60fps | No Features | 8/10 | 7/10 |
 | Runcam MIPI | Runcam | 19mmx19mm | 60fps | No Features | 8/10 | 7/10 |
 | Nebula Micro | Caddx | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | 6/10 | 3.5/10 |
 | Eachine Micro | Eachine | 19mmx19mm | 60fps | No Features (Also does analog. Changes to picture in analog apply to digital.) | 6/10 | 3.5/10 | 
