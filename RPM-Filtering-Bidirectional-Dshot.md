@@ -6,10 +6,10 @@
 " target="_blank"><img src="https://img.youtube.com/vi/6a69juWsqyU/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 
-<u><b><h3>BLheli-S Free RPM Filtering JazzMaverick vs. JESC (How-To)
+<u><b><h3>I'm flashing BlueJay to all my BLHeli S ESC's and you should too
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=NgBJJG0slM4
-" target="_blank"><img src="https://img.youtube.com/vi/NgBJJG0slM4/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=yEDhnBUFQNI
+" target="_blank"><img src="https://img.youtube.com/vi/yEDhnBUFQNI/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 
 <u><b><h3>Betaflight Filter Settings #3: RPM FILTER | Setup & Tuning
